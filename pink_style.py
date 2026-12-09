@@ -72,6 +72,8 @@ def pink_barh(labels, values, title="", xlabel="", annotations=None,
     """
     labels, values = list(labels), list(values)
     fig, ax = plt.subplots(figsize=(9, 0.6 * len(labels) + 1.8))
+    if isinstance(color, (list, tuple)):
+        color = list(color)[::-1]  # first colour goes on the top bar
     ax.barh(labels[::-1], values[::-1], color=color, edgecolor=DARK_PINK)
     ax.set_title(title)
     ax.set_xlabel(xlabel)
