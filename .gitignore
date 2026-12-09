@@ -1,0 +1,7 @@
+*.csv
+data/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+notebooks/hertechera-5-cute-data-projects/
+notebooks/outputs/
